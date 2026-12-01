@@ -456,6 +456,7 @@ body::before {
 /* desktop: the original 4 buttons set the layout (phone stays exactly where it was); Finance sits right after them, and JS centers the 5 under the phone */
 @media (min-width:1131px){.demo .picker{position:relative}.demo .picker button[data-go=fin]{position:absolute;top:0;left:calc(100% + 6px)}}
 .logos .qonto svg.qonto-wm{height:18px;width:auto;flex:none;display:block}@media (max-width:520px){.logos .qonto svg.qonto-wm{height:15px}}
+.foot .legal a{color:inherit;text-underline-offset:3px;text-decoration-thickness:1px}
 .copy .logos{grid-template-columns:repeat(4,max-content);align-items:center}@media (max-width:389px){.copy .logos{grid-template-columns:repeat(3,max-content)}}
 .picker button[data-go=fin]{grid-column:1/-1}
 .picker button.nd-target{position:relative;z-index:7}
@@ -693,6 +694,7 @@ body::before {
 
 <footer id="impressum" class="wrap foot">
   <span>Contact: <a class="mail" href="mailto:team@kobonow.com">team@kobonow.com</a></span>
+  <span class="legal"><a href="/legal.html#legal-notice">Legal Notice</a> · <a href="/legal.html#privacy">Privacy</a> · <a href="/legal.html#terms">Terms</a></span>
   <span class="copy">© 2026 KOBO Now LLC</span>
 </footer>
 <script>
